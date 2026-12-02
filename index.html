@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Modern nail tech booking website with appointments and secure online payments." />
+  <title>Nail Tech Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="page-shell header-shell">
+      <div class="brand">
+        <span class="brand-mark">N</span>
+        <div>
+          <p class="eyebrow">Nail Tech Studio</p>
+          <strong>Professional booking made easy</strong>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#booking">Book</a>
+        <a href="#features">Why choose us</a>
+        <a id="admin-link" href="#admin">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="ribbon-nav" aria-label="Quick navigation">
+    <a href="#booking">Book</a>
+    <a href="#features">Why choose us</a>
+    <a href="#admin">Admin</a>
+  </div>
+
+  <main class="page-shell">
+    <section class="hero section reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">Nail Tech SaaS</p>
+        <h1>Beautiful nails, seamless booking.</h1>
+        <p>Deliver a premium appointment experience that lets clients schedule and pay online with confidence.</p>
+        <a class="button button-primary" href="#booking">Book Now</a>
+      </div>
+      <div class="hero-panel">
+        <article class="panel-card">
+          <p class="panel-title">Popular service</p>
+          <h2>Gel manicure</h2>
+          <p>Long-lasting shine, custom color, and polished detail for every client.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="booking" class="section booking-section reveal">
+      <div class="section-header">
+        <p class="eyebrow">Book an appointment</p>
+        <h2>Choose your service, date, and time.</h2>
+      </div>
+
+      <form id="booking-form" class="booking-form">
+        <fieldset class="form-grid">
+          <label for="fullName">
+            Full name
+            <input id="fullName" name="fullName" type="text" placeholder="Alex Morgan" required />
+          </label>
+          <label for="email">
+            Email address
+            <input id="email" name="email" type="email" placeholder="alex@example.com" required />
+          </label>
+          <label for="service">
+            Service
+            <select id="service" name="service" required>
+              <option value="Gel Manicure" data-price="6500">Gel Manicure - $65</option>
+              <option value="Acrylic Set" data-price="7500">Acrylic Set - $75</option>
+              <option value="Nail Art Design" data-price="8500">Nail Art Design - $85</option>
+              <option value="Express Pedicure" data-price="5500">Express Pedicure - $55</option>
+            </select>
+          </label>
+          <label for="appointmentDate">
+            Appointment date
+            <input id="appointmentDate" name="appointmentDate" type="date" required />
+          </label>
+          <label for="appointmentTime">
+            Appointment time
+            <input id="appointmentTime" name="appointmentTime" type="time" required />
+          </label>
+        </fieldset>
+
+        <div class="form-footer">
+          <div class="price-summary">
+            <span>Estimated total</span>
+            <strong id="totalPrice">$65</strong>
+          </div>
+          <button type="submit" class="button button-secondary">Pay &amp; Confirm</button>
+        </div>
+
+        <p class="hint">Payments are processed securely through Stripe. No card details are stored here.</p>
+      </form>
+
+      <div id="booking-status" class="status-message" aria-live="polite"></div>
+    </section>
+
+    <section id="features" class="section trust-section reveal">
+      <div class="section-header">
+        <p class="eyebrow">Why choose us</p>
+        <h2>Designed for a premium salon experience.</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Fast booking</h3>
+          <p>Clients complete their reservation in seconds with a simple interface.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Secure payments</h3>
+          <p>Stripe checkout protects card details and reduces payment friction.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Booking history</h3>
+          <p>Admin dashboards let you review appointments and track confirmed clients.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="admin" class="section admin-section hidden reveal" aria-labelledby="admin-heading">
+      <div class="section-header">
+        <p class="eyebrow">Admin dashboard</p>
+        <h2 id="admin-heading">Manage appointments</h2>
+      </div>
+      <div class="admin-panel">
+        <button id="admin-login" class="button button-primary">Enter admin token</button>
+        <div id="admin-status" class="status-message"></div>
+        <div id="admin-content" class="admin-content hidden">
+          <h3>Booking history</h3>
+          <ul id="admin-bookings" class="admin-bookings-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy-policy" class="section lower-section reveal">
+      <div class="section-header">
+        <p class="eyebrow">Privacy Policy</p>
+        <h2>Your privacy is always protected.</h2>
+      </div>
+      <p>We collect only the details needed to confirm appointments and process secure payments. Client data is handled responsibly and never shared without consent.</p>
+    </section>
+
+    <section id="terms-conditions" class="section lower-section reveal">
+      <div class="section-header">
+        <p class="eyebrow">Terms & Conditions</p>
+        <h2>Clear service terms for every booking.</h2>
+      </div>
+      <p>All appointments are subject to our booking policies, cancellation guidelines, and payment terms. Clients agree to receive email confirmation and reminders for scheduled services.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Footer">
+    <div class="page-shell footer-shell">
+      <div class="footer-brand">
+        <span class="brand-mark">N</span>
+        <div>
+          <p class="eyebrow">Nail Tech Studio</p>
+          <small>Your pastel purple salon booking partner.</small>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#booking">Book</a>
+        <a href="#features">Why choose us</a>
+        <a href="#admin">Admin</a>
+      </nav>
+      <div class="footer-links">
+        <a href="#privacy-policy">Privacy Policy</a>
+        <a href="#terms-conditions">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
